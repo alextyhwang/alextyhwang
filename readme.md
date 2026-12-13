@@ -22,13 +22,15 @@ I study Computer Science at [RIT](https://www.rit.edu/) and build AI products, g
   Last 30 days: 2,486 visitors and 7,233 page views. Past 16 months on Google Search: 6.55K clicks and 99.4K impressions.
 - <img align="absmiddle" src="project-icons/ourbets.svg" width="16" height="16" alt="OurBets icon"> [**OurBets**](https://ourbets.app): Prediction markets for friend groups, with virtual balances, live odds, charts, and leaderboards.
 
+### Open Source Contributions
+
+- <img align="absmiddle" src="project-icons/t3code.png" width="16" height="16" alt="T3 Code icon"> Contributor to [**T3 Code**](https://github.com/pingdotgg/t3code): fixed MCP apps so resuming an idle Codex thread keeps its own workspace and MCP servers ([#38468](https://github.com/pingdotgg/t3code/pull/38468)).
+- <img align="absmiddle" src="project-icons/immich.svg" width="16" height="16" alt="Immich icon"> Contributor to [**Immich**](https://github.com/immich-app/immich): added a regression test for HEIF files with more image items than the decoder's security limit, which used to break thumbnail generation ([#33232](https://github.com/immich-app/immich/pull/33232)).
+
 ### More Open Source
 
-- <img align="absmiddle" src="project-icons/spotify-cupertino.svg" width="16" height="16" alt="Spotify Cupertino icon"> [**Spotify Cupertino**](https://github.com/alextyhwang/spotify-cupertino): Spotify redesigned to look and feel like a native Mac app, and use less CPU. One-line installer.
 - <img align="absmiddle" src="project-icons/imessages-chatbot-server.png" height="16" alt="iMessages Chatbot Server icon"> [**iMessages Chatbot Server**](https://github.com/alextyhwang/iMessages-Chatbot-Server): Python iMessage API gateway for concurrent AI conversations through macOS Messages.
-- <img align="absmiddle" src="project-icons/texttyper.png" height="16" alt="texttyper icon"> [**texttyper**](https://github.com/alextyhwang/texttyper): Human-like typing automation with configurable WPM, natural pauses, typo correction, and markdown support.
 - <img align="absmiddle" src="project-icons/atw-client.svg" width="16" height="16" alt="ATW Client icon"> [**ATW Client**](https://github.com/alextyhwang/ATW-Client): Minecraft 1.8.9 client focused on Hypixel BedWars improvements.
-- <img align="absmiddle" src="project-icons/atws-levelhead.svg" width="16" height="16" alt="ATW's Levelhead icon"> [**ATW's Levelhead**](https://github.com/alextyhwang/ATW-s-Levelhead): Hypixel Levelhead mod for Weave.
 
 ### Elsewhere
 
