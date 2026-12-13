@@ -1,6 +1,6 @@
 # Registers the local publisher that keeps the profile's T3 charts current.
 # It reads only the aggregate spend section of t3plus-home.json and pushes the
-# four SVGs to the profile repository's output branch once per hour.
+# two usage SVGs to the profile repository's output branch once per hour.
 param(
   [string]$Python = (Get-Command python.exe -ErrorAction SilentlyContinue).Source,
   [string]$Feed = (Join-Path $HOME ".t3\userdata\tailnet-files\t3plus-home.json")

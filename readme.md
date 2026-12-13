@@ -19,7 +19,7 @@ I study Computer Science at [RIT](https://www.rit.edu/) and build AI products, g
 - <img align="absmiddle" src="project-icons/chatio-benchmark.svg" width="16" height="16" alt="Chatio Benchmark icon"> [**Chatio Benchmark**](https://chatio.dev): A LLM benchmark focused on practical assistant behavior. ~500 private prompts<br>
   30 leading models, 5 pillars, human review, LLM judges, deterministic checks.
 - <img align="absmiddle" src="project-icons/word-hunt.png" width="16" height="16" alt="Word Hunt icon"> [**Word Hunt**](https://wordhunt.org): Word-tile game with daily puzzles, free play, friend challenges, and leaderboards.<br>
-  2100+ Active Users, 105K Search impressions, 3.9K organic clicks, and 14,988 page views in past 30 days.
+  Last 30 days: 2,486 visitors and 7,233 page views. Past 16 months on Google Search: 6.55K clicks and 99.4K impressions.
 - <img align="absmiddle" src="project-icons/ourbets.svg" width="16" height="16" alt="OurBets icon"> [**OurBets**](https://ourbets.app): Prediction markets for friend groups, with virtual balances, live odds, charts, and leaderboards.
 
 ### More Open Source
@@ -38,5 +38,3 @@ I study Computer Science at [RIT](https://www.rit.edu/) and build AI products, g
 
 <img src="https://raw.githubusercontent.com/alextyhwang/alextyhwang/output/usage-dark.svg#gh-dark-mode-only" alt="T3 Code daily processed AI tokens over the last 30 days, for every provider" width="840">
 <img src="https://raw.githubusercontent.com/alextyhwang/alextyhwang/output/usage-light.svg#gh-light-mode-only" alt="T3 Code daily processed AI tokens over the last 30 days, for every provider" width="840">
-<img src="https://raw.githubusercontent.com/alextyhwang/alextyhwang/output/cost-dark.svg#gh-dark-mode-only" alt="T3 Code daily API-equivalent AI cost over the last 30 days, for every provider" width="840">
-<img src="https://raw.githubusercontent.com/alextyhwang/alextyhwang/output/cost-light.svg#gh-light-mode-only" alt="T3 Code daily API-equivalent AI cost over the last 30 days, for every provider" width="840">

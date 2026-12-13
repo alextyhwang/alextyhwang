@@ -1,6 +1,6 @@
 """Renders the dithered images for the profile README.
 
-    python tools/render.py usage  OUT_DIR   # token and cost charts
+    python tools/render.py usage  OUT_DIR   # token charts
     python tools/render.py static OUT_DIR   # composer header and social buttons (run once, commit)
 
 The dither follows t3+ (github.com/alextyhwang/t3plus): Bayer ordered dither,
@@ -610,8 +610,6 @@ def main(argv):
             raise SystemExit("ai-activity returned no days")
         for theme in THEMES:
             files[f"usage-{theme}.svg"] = usage_chart(theme, usage)
-            if usage["source"] == "t3plus-spend":
-                files[f"cost-{theme}.svg"] = usage_chart(theme, usage, metric="cost")
     else:
         for theme in THEMES:
             files[f"header-{theme}.svg"] = header_b(theme)

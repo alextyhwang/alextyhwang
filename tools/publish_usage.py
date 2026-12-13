@@ -19,7 +19,7 @@ import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DEFAULT_FEED = pathlib.Path.home() / ".t3" / "userdata" / "tailnet-files" / "t3plus-home.json"
-ASSETS = ("usage-dark.svg", "usage-light.svg", "cost-dark.svg", "cost-light.svg")
+ASSETS = ("usage-dark.svg", "usage-light.svg")
 GIT = shutil.which("git") or r"C:\Program Files\Git\cmd\git.exe"
 
 
