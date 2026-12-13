@@ -14,14 +14,15 @@ I study Computer Science at [RIT](https://www.rit.edu/) and build AI products, g
 
 ### Projects
 
-- <img align="absmiddle" src="project-icons/chatio-chat.svg" width="16" height="16" alt="Chatio Chat icon"> [**Chatio Chat**](https://github.com/alextyhwang/chatio-chat): An open source general use AI chat for developers. Works with any model. Create and test your harness.<br>
-  OpenAI API, Anthropic, Google Vertex, 300+ OpenRouter models, BYO API keys, local browser storage, Apache-2.0.
+- <img align="absmiddle" src="project-icons/chatio-chat.svg" width="16" height="16" alt="Chatio Chat icon"> [**Chatio Chat**](https://github.com/alextyhwang/chatio-chat): An open source general use AI chat for developers. Works with any model. Create and test your harness.
 
-- <img align="absmiddle" src="project-icons/chatio-benchmark.svg" width="16" height="16" alt="Chatio Benchmark icon"> [**Chatio Benchmark**](https://chatio.dev): A LLM benchmark focused on practical assistant behavior. ~500 private prompts<br>
-  30 leading models, 5 pillars, human review, LLM judges, deterministic checks.
+- <img align="absmiddle" src="project-icons/chatio-benchmark.svg" width="16" height="16" alt="Chatio Benchmark icon"> [**Chatio Benchmark**](https://chatio.dev): A LLM benchmark focused on practical assistant behavior. ~500 private prompts.
 
-- <img align="absmiddle" src="project-icons/word-hunt.png" width="16" height="16" alt="Word Hunt icon"> [**Word Hunt**](https://wordhunt.org): Word-tile game with daily puzzles, free play, friend challenges, and leaderboards.<br>
-  Last 30 days: 2,486 visitors and 7,233 page views. Past 16 months on Google Search: 6.55K clicks and 99.4K impressions.
+  > 30 leading models, 5 pillars, human review, LLM judges, deterministic checks.
+
+- <img align="absmiddle" src="project-icons/word-hunt.png" width="16" height="16" alt="Word Hunt icon"> [**Word Hunt**](https://wordhunt.org): Word-tile game with daily puzzles, free play, friend challenges, and leaderboards.
+
+  > Last 30 days: 2,486 visitors and 7,233 page views. Past 16 months on Google Search: 6.55K clicks and 99.4K impressions.
 
 - <img align="absmiddle" src="project-icons/ourbets.svg" width="16" height="16" alt="OurBets icon"> [**OurBets**](https://ourbets.app): Prediction markets for friend groups, with virtual balances, live odds, charts, and leaderboards.
 
@@ -39,8 +40,9 @@ I study Computer Science at [RIT](https://www.rit.edu/) and build AI products, g
 
 ### Elsewhere
 
-- <img align="absmiddle" src="project-icons/bay-area-stem-academy.png" width="16" height="16" alt="Bay Area Stem Academy icon"> Founder of [**Bay Area Stem Academy**](https://bayareastemacademy.org), a 501(c)(3) running free STEM camps for K-12 students: 660+ students taught, 17+ free camps, $35,000+ in free STEM education, and $5,000+ donated.<br>
-  Partnerships with SanDisk, IBM, and local schools and community organizations.
+- <img align="absmiddle" src="project-icons/bay-area-stem-academy.png" width="16" height="16" alt="Bay Area Stem Academy icon"> Founder and President of [**Bay Area Stem Academy**](https://bayareastemacademy.org), a 501(c)(3) running free STEM camps for K-12 students.
+
+  > 660+ students taught, 17+ free camps, $35,000+ in free STEM education, and $5,000+ donated. Partnerships with SanDisk, IBM, and local schools and community organizations.
 
 <br>
 
