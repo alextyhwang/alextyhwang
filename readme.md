@@ -26,7 +26,7 @@ I study Computer Science at [RIT](https://www.rit.edu/) and build AI products, g
 
 - <img align="absmiddle" src="project-icons/ourbets.svg" width="16" height="16" alt="OurBets icon"> [**OurBets**](https://ourbets.app): Prediction markets for friend groups, with virtual balances, live odds, charts, and leaderboards.
 
-- <img align="absmiddle" src="project-icons/t3plus.svg" width="16" height="16" alt="t3+ icon"> [**t3+**](https://github.com/alextyhwang/t3plus): Chrome extension for the T3 Code web app, with a pixel-art glow behind a glass composer, usage widgets, bot threads, profile tabs, and a screenshot mode.
+- <img align="absmiddle" src="project-icons/dither-code.svg" width="16" height="16" alt="dither-code icon"> [**dither-code**](https://github.com/alextyhwang/dither-code): Unofficial add-on for T3 Code, with graphs of your Codex and Claude limits, a pixel-art glow behind a glass composer, bot threads, profile tabs, and a screenshot mode.
 
 ### Open Source
 

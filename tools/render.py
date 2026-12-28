@@ -3,7 +3,7 @@
     python tools/render.py usage  OUT_DIR   # token charts
     python tools/render.py static OUT_DIR   # composer header and social buttons (run once, commit)
 
-The dither follows t3+ (github.com/alextyhwang/t3plus): Bayer ordered dither,
+The dither follows dither-code (github.com/alextyhwang/dither-code): Bayer ordered dither,
 2 px cells everywhere (images are 840 px wide, the README column is 846 px, so
 they show 1:1), the composer glow from ditherMath.js, the chart fill from
 ditherChart.js and the button tiles from botArt.js. Text is drawn as Geist
@@ -113,7 +113,7 @@ def shade(rgb, l):
 def glow_tones(rgb, theme):
     _, l, _ = colorsys.rgb_to_hls(*[c / 255 for c in rgb])
     base = min(0.62, max(0.45, l))
-    if theme == "dark":  # t3+ glowTones("bayer"): deep -> accent -> hot
+    if theme == "dark":  # dither-code glowTones("bayer"): deep -> accent -> hot
         return [None, (shade(rgb, base * 0.45), 0.7), (shade(rgb, base * 0.75), 0.88), (rgb, 1), (shade(rgb, min(0.88, base + 0.25)), 1)]
     # Light mode inverts the lightness ramp: pale at the rim, deep in the core.
     return [None, (shade(rgb, 0.86), 0.8), (shade(rgb, 0.72), 0.9), (rgb, 1), (shade(rgb, 0.36), 1)]
@@ -561,7 +561,7 @@ GLYPHS = {
 
 
 def bot_index(x, y, cols, rows, boost=0.0):
-    """t3+ botArt.js ditherIndex: stop 0 light, 1 mid, 2 dark, lit from the top left."""
+    """dither-code botArt.js ditherIndex: stop 0 light, 1 mid, 2 dark, lit from the top left."""
     cx = (x + 0.5) / cols - BOT_LIGHT[0]
     cy = (y + 0.5) / rows - BOT_LIGHT[1]
     t = max(0.0, min(1.0, math.hypot(cx, cy) / 0.95 - boost))
@@ -571,7 +571,7 @@ def bot_index(x, y, cols, rows, boost=0.0):
 
 
 def bot_tile(stops, glyph):
-    """A t3+ bot-style tile: three dithered stops, the mark outlined in the dark
+    """A dither-code bot-style tile: three dithered stops, the mark outlined in the dark
     stop like the bots' eyes, and the mark itself dithered from white (top) into
     the light stop (bottom) so it is not flat white."""
     rows = [r for r in glyph.strip("\n").splitlines()]
